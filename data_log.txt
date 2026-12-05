@@ -1,0 +1,17 @@
+season 2026 week 13
+players returned: 1064
+ROS check on 40 players: full-style err 7857, remaining-style err 297 -> season_as_is
+   Jahmyr Gibbs season 161.02 actual 329.4 wk 28.41
+   Amon-Ra St. Brown season 110.0 actual 219.7 wk 18.7
+   CeeDee Lamb season 106.54 actual 272.6 wk 20.36
+   Ja'Marr Chase season 130.76 actual 204.4 wk 20.27
+   Jaxon Smith-Njigba season 129.74 actual 289.96 wk 24.8
+   Christian McCaffrey season 117.5 actual 246.3 wk 20.01
+   Josh Allen season 115.71 actual 238.72 wk 20.34
+   James Cook III season 106.17 actual 206.8 wk 18.18
+lineup slots: {'0': 1, '2': 2, '4': 2, '6': 1, '7': 1, '16': 1, '17': 1}
+free agents: 602 | best ROS by pos: {'D/ST': 'Rams D/ST 44', 'K': 'Dominic Zvada 61', 'QB': 'J.J. McCarthy 97', 'RB': 'Ollie Gordon II 86', 'TE': 'Kyle Pitts Sr. 48', 'WR': 'Jalen Coker 71'}
+league teams: 8 mary team id: 8
+wrote 711 players
+trade log token: present
+encrypted 93561 bytes
