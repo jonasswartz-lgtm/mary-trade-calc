@@ -1,0 +1,17 @@
+season 2026 week 14
+players returned: 1067
+ROS check on 40 players: full-style err 7916, remaining-style err 190 -> season_as_is
+   Jahmyr Gibbs season 126.88 actual 352.9 wk 26.39
+   Amon-Ra St. Brown season 92.0 actual 231.8 wk 20.3
+   Christian McCaffrey season 102.88 actual 271.1 wk 18.68
+   Ja'Marr Chase season 107.89 actual 233.6 wk 20.37
+   Jaxon Smith-Njigba season 98.16 actual 295.16 wk 19.81
+   Josh Allen season 98.73 actual 260.4 wk 19.26
+   James Cook III season 87.7 actual 221.1 wk 17.5
+   Bijan Robinson season 98.24 actual 239.2 wk 17.99
+lineup slots: {'0': 1, '2': 2, '4': 2, '6': 1, '7': 1, '16': 1, '17': 1}
+free agents: 603 | best ROS by pos: {'D/ST': 'Rams D/ST 37', 'K': 'Jason Sanders 54', 'QB': 'Bo Nix 86', 'RB': 'Jacory Croskey-Merritt 56', 'TE': 'AJ Barner 41', 'WR': 'Garrett Wilson 67'}
+league teams: 8 mary team id: 8
+wrote 712 players
+trade log token: present
+encrypted 93716 bytes
