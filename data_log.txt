@@ -1,0 +1,17 @@
+season 2026 week 15
+players returned: 1069
+ROS check on 40 players: full-style err 8868, remaining-style err 153 -> season_as_is
+   Jahmyr Gibbs season 98.91 actual 352.9 wk 22.13
+   Ja'Marr Chase season 82.46 actual 248.6 wk 21.54
+   Jaxon Smith-Njigba season 82.73 actual 337.26 wk 21.07
+   Amon-Ra St. Brown season 73.93 actual 257.0 wk 17.54
+   Christian McCaffrey season 84.65 actual 312.9 wk 21.43
+   Josh Allen season 87.11 actual 295.54 wk 21.49
+   CeeDee Lamb season 85.18 actual 293.5 wk 20.36
+   James Cook III season 70.67 actual 247.8 wk 17.85
+lineup slots: {'0': 1, '2': 2, '4': 2, '6': 1, '7': 1, '16': 1, '17': 1}
+free agents: 609 | best ROS by pos: {'D/ST': 'Rams D/ST 30', 'K': 'Chris Boswell 40', 'QB': 'Fernando Mendoza 67', 'RB': 'Ollie Gordon II 54', 'TE': 'Cade Otton 36', 'WR': 'Deebo Samuel Sr. 56'}
+league teams: 8 mary team id: 8
+wrote 717 players
+trade log token: present
+encrypted 94328 bytes
