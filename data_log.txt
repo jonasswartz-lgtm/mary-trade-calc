@@ -1,0 +1,17 @@
+season 2026 week 16
+players returned: 1069
+ROS check on 40 players: full-style err 9467, remaining-style err 112 -> season_as_is
+   Jahmyr Gibbs season 76.98 actual 383.1 wk 26.49
+   Ja'Marr Chase season 61.55 actual 275.7 wk 20.59
+   Jaxon Smith-Njigba season 61.59 actual 381.96 wk 19.95
+   Christian McCaffrey season 65.65 actual 312.9 wk 19.59
+   CeeDee Lamb season 60.69 actual 297.6 wk 19.61
+   Josh Allen season 68.7 actual 354.22 wk 20.82
+   Kenneth Walker III season 67.84 actual 250.7 wk 19.52
+   Amon-Ra St. Brown season 55.44 actual 263.4 wk 18.6
+lineup slots: {'0': 1, '2': 2, '4': 2, '6': 1, '7': 1, '16': 1, '17': 1}
+free agents: 615 | best ROS by pos: {'D/ST': 'Rams D/ST 24', 'K': 'Chris Boswell 29', 'QB': 'Tommy DeVito 49', 'RB': 'Quinshon Judkins 40', 'TE': 'Juwan Johnson 29', 'WR': 'Garrett Wilson 39'}
+league teams: 8 mary team id: 8
+wrote 723 players
+trade log token: present
+encrypted 95044 bytes
