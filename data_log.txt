@@ -1,0 +1,17 @@
+season 2026 week 17
+players returned: 1072
+ROS check on 40 players: full-style err 10055, remaining-style err 51 -> season_as_is
+   Jahmyr Gibbs season 49.54 actual 407.5 wk 24.55
+   Jaxon Smith-Njigba season 41.59 actual 381.96 wk 21.4
+   Ja'Marr Chase season 40.73 actual 289.7 wk 20.96
+   Josh Allen season 46.41 actual 354.22 wk 23.39
+   Christian McCaffrey season 44.48 actual 322.6 wk 21.82
+   Kenneth Walker III season 44.91 actual 267.8 wk 21.23
+   Amon-Ra St. Brown season 36.56 actual 278.8 wk 18.25
+   Brock Bowers season 32.0 actual 197.3 wk 17.46
+lineup slots: {'0': 1, '2': 2, '4': 2, '6': 1, '7': 1, '16': 1, '17': 1}
+free agents: 616 | best ROS by pos: {'D/ST': '49ers D/ST 17', 'K': 'Justin Tucker 20', 'QB': 'Shedeur Sanders 32', 'RB': 'RJ Harvey 28', 'TE': 'Dalton Kincaid 18', 'WR': 'Pat Bryant 28'}
+league teams: 8 mary team id: 8
+wrote 724 players
+trade log token: present
+encrypted 95387 bytes
